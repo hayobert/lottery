@@ -1,0 +1,16 @@
+# Go
+/bin/
+/dist/
+*.exe
+*.test
+
+# Generated outputs (keep directory structure)
+outputs/predictions/*.csv
+outputs/backtests/*.csv
+outputs/analysis/*.csv
+outputs/analysis/*.txt
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
